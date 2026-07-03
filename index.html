@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova AI Voice Assistant</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="top-section">
+            <div class="ai-circle">
+                <div class="pulse"></div>
+                <i class="fa-solid fa-robot"></i>
+            </div>
+
+            <h1>Nova AI</h1>
+            <p class="subtitle">Your Personal Voice Assistant</p>
+        </div>
+
+        <div class="assistant-box">
+            <p class="label">Assistant Says</p>
+            <h2 id="assistant-text">Hello! Click mic and speak.</h2>
+        </div>
+
+        <div class="user-box">
+            <p class="label">You Said</p>
+            <h2 id="user-text">Waiting...</h2>
+        </div>
+
+        <button id="mic-btn" type="button">
+            <i class="fa-solid fa-microphone"></i>
+        </button>
+
+        <p class="tap-text">Tap mic to speak</p>
+
+        <div class="commands">
+            <h3>Try Commands</h3>
+
+            <div class="command-list">
+                <span>Open YouTube</span>
+                <span>Open GitHub</span>
+                <span>Open Google</span>
+                <span>What time is it</span>
+                <span>What is date</span>
+                <span>Search AI projects</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
