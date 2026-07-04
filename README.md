@@ -6,7 +6,7 @@ It uses the Web Speech API for voice recognition and speech synthesis.
 ---
 
 ## 🚀 Live Demo
-https://rickshitha-developer.github.io/ai-voice-assitant/
+https://rickshitha2006.github.io/AI-voice-assistant/
 
 ---
 
